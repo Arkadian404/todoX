@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "baseUrl": "./src",
+        "paths": {
+            "@/*": ["*"]
+        },
+        "checkJs": true,
+        "jsx": "react-jsx",
+        "ignoreDeprecations": "6.0"
+    },
+    "include": ["src"]
+}
